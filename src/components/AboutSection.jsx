@@ -28,7 +28,7 @@ export const AboutSection = () => {
                 Contact Me
               </a>
               <a
-                href="..\public\files\Resume.pdf"
+                href="..\files\Liam_OGara_Resume.pdf"
                 className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
                 download="LiamOGaraResume"
               >

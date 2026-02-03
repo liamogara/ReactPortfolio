@@ -3,6 +3,7 @@ import { useState } from "react";
 
 const skills = [
   { name: "C#", level: 85, category: "backend" },
+  { name: "Python", level: 85, category: "backend" },
   { name: "C++", level: 60, category: "backend" },
   { name: ".NET/ASP.NET", level: 85, category: "backend" },
   { name: "PostgreSQL", level: 75, category: "backend" },
@@ -12,6 +13,7 @@ const skills = [
 
   { name: "HTML/CSS", level: 75, category: "frontend" },
   { name: "JavaScript", level: 75, category: "frontend" },
+  { name: "Angular", level: 65, category: "frontend" },
   { name: "React", level: 65, category: "frontend" },
   { name: "TypeScript", level: 65, category: "frontend" },
   { name: "Tailwind CSS", level: 65, category: "frontend" },

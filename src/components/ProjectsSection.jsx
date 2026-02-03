@@ -3,12 +3,30 @@ import { ArrowRight, Github } from "lucide-react";
 const projects = [
   {
     id: 1,
+    title: "Habit Scheduler",
+    description:
+      "Habit Scheduler is a full-stack habit scheduling application that generates weekly schedules based on user-defined constraints.",
+    image: "/projects/Habit-Scheduler.png",
+    tags: ["C#", "Angular", "Tailwind CSS", "ASP.NET", "TypeScript", "PostgreSQL", "Docker"],
+    url: "https://habit-scheduler.netlify.app/",
+  },
+  {
+    id: 2,
     title: "ReadSynch",
     description:
       "ReadSynch is a full-stack web application that allows users to track books they've read, view detailed book information, log progress, leave ratings, and manage personal reading lists. The app integrates with the Google Books API to search and add books to a user’s library.",
     image: "/projects/readSynch.png",
     tags: ["C#", "ASP.NET", "JavaScript", "PostgreSQL"],
-    githubUrl: "https://github.com/liamogara/ReadSynch",
+    url: "https://github.com/liamogara/ReadSynch",
+  },
+  {
+    id: 3,
+    title: "Pokémon Image Classification",
+    description:
+      "Created a VGG-inspired CNN from scratch to classify the first 150 Pokémon at  72.5% accuracy",
+    image: "/projects/pokemonClassification.png",
+    tags: ["Python", "PyTorch", "Scikit-learn"],
+    url: "https://www.kaggle.com/code/liogara/pokemon-cnn",
   },
 ];
 
@@ -18,12 +36,12 @@ export const ProjectsSection = () => {
       <div className="container mx-auto max-w-5xl">
         <h2 className="text-3xl md:text-4xl font-bold mb-4 text-center">
           {" "}
-          Featured <span className="text-primary"> Project</span>
+          Featured <span className="text-primary"> Projects</span>
         </h2>
 
         <p className="text-center text-muted-foreground mb-12 max-2-2xl mx-auto">
           {" "}
-          This is recent project I've worked on that highlights some of my
+          Here are some recent projects I've worked on that highlight some of my
           skills!
         </p>
 
@@ -33,7 +51,15 @@ export const ProjectsSection = () => {
               key={key}
               className="group bg-card rounded-lg overflow-hidden shadow-xs card-hover"
             >
-              <div className="overflow-hidden">
+
+
+                <h3 className="text-xl font-semibold mt-1"> {project.title}</h3>
+                <p className="text-muted-foreground text-sm mb-4">
+                  {" "}
+                  {project.description}
+                </p>
+
+                <div className="overflow-hidden">
                 <img
                   src={project.image}
                   alt={project.title}
@@ -50,21 +76,15 @@ export const ProjectsSection = () => {
                   ))}
                 </div>
 
-                <h3 className="text-xl font-semibold mt-1"> {project.title}</h3>
-                <p className="text-muted-foreground text-sm mb-4">
-                  {" "}
-                  {project.description}
-                </p>
-
                 <div className="flex flex-col justify-between items-center">
-                  <h4 className="font-medium mb-4">Github Repository:</h4>
+                  <h4 className="font-medium mb-4">Link:</h4>
                   <div className="flex space-x-3">
                     <a
-                      href={project.githubUrl}
+                      href={project.url}
                       target="_blank"
                       className="text-foreground/80 hover:text-primary transition-colors duration-300"
                     >
-                      <Github size={30} />
+                      {project.url}
                     </a>
                   </div>
                 </div>
